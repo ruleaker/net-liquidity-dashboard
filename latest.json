@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-30",
-  "net_liquidity_T": 5.857,
-  "walcl_T": 6.758,
-  "tga_T": 0.9,
-  "rrp_T": 0.001,
-  "delta_30d_T": 0.013,
-  "updated_utc": "2026-12-31 02:06 UTC"
+  "as_of": "2026-12-31",
+  "net_liquidity_T": 5.829,
+  "walcl_T": 6.751,
+  "tga_T": 0.899,
+  "rrp_T": 0.022,
+  "delta_30d_T": -0.015,
+  "updated_utc": "2027-01-01 02:21 UTC"
 }
